@@ -1,0 +1,9 @@
+title: DSC180A Methodology 4
+description: GitHub Pages + Jekyll • Part 2
+theme: minima     
+markdown: kramdown
+kramdown:
+  math_engine: mathjax  
+  input: GFM
+plugins:
+  - jekyll-feed
